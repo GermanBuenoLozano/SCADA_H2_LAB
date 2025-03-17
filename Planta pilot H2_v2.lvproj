@@ -88,7 +88,10 @@
 			<Item Name="calculo_m_H2 (SubVI).vi" Type="VI" URL="../calculo_m_H2 (SubVI).vi"/>
 		</Item>
 		<Item Name="Test" Type="Folder">
+			<Item Name="Sort_by_ids.vi" Type="VI" URL="../SubVIs/Sort_by_ids.vi"/>
+			<Item Name="sORT_TIMESTAMP.vi" Type="VI" URL="../SubVIs/sORT_TIMESTAMP.vi"/>
 			<Item Name="Historico_consumo.vi" Type="VI" URL="../SubVIs/Historico_consumo.vi"/>
+			<Item Name="Plot.vi" Type="VI" URL="../SubVIs/Plot.vi"/>
 		</Item>
 		<Item Name="Modelo planta H2_V2.vi" Type="VI" URL="../Modelo planta H2_V2.vi"/>
 		<Item Name="S7-1200_OPCUA.lvlib" Type="Library" URL="../S7-1200_OPCUA.lvlib"/>
@@ -96,6 +99,7 @@
 		<Item Name="SALICRUAPI.lvlib" Type="Library" URL="../SALICRUAPI.lvlib"/>
 		<Item Name="Shared_variables.lvlib" Type="Library" URL="../Data types/Shared_variables.lvlib"/>
 		<Item Name="DB_API.lvclass" Type="LVClass" URL="../SubVIs/DB_API/DB_API.lvclass"/>
+		<Item Name="Split_data_discontinue(SubVI).vi" Type="VI" URL="../SubVIs/Split_data_discontinue(SubVI).vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="Clear Errors.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Clear Errors.vi"/>
@@ -127,7 +131,16 @@
 				<Item Name="LabVIEWHTTPClient.lvlib" Type="Library" URL="/&lt;vilib&gt;/httpClient/LabVIEWHTTPClient.lvlib"/>
 				<Item Name="Path To Command Line String.vi" Type="VI" URL="/&lt;vilib&gt;/AdvancedString/Path To Command Line String.vi"/>
 				<Item Name="PathToUNIXPathString.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/CFURL.llb/PathToUNIXPathString.vi"/>
-				<Item Name="Waveform Array To Dynamic.vi" Type="VI" URL="/&lt;vilib&gt;/express/express shared/transition.llb/Waveform Array To Dynamic.vi"/>
+				<Item Name="Less Comparable.lvclass" Type="LVClass" URL="/&lt;vilib&gt;/Comparison/Less/Less Comparable/Less Comparable.lvclass"/>
+				<Item Name="Less Functor.lvclass" Type="LVClass" URL="/&lt;vilib&gt;/Comparison/Less/Less Functor/Less Functor.lvclass"/>
+				<Item Name="Less.vim" Type="VI" URL="/&lt;vilib&gt;/Comparison/Less.vim"/>
+				<Item Name="Sort 1D Array Core.vim" Type="VI" URL="/&lt;vilib&gt;/Array/Helpers/Sort 1D Array Core.vim"/>
+				<Item Name="Sort 1D Array.vim" Type="VI" URL="/&lt;vilib&gt;/Array/Sort 1D Array.vim"/>
+				<Item Name="Equal Functor.lvclass" Type="LVClass" URL="/&lt;vilib&gt;/Comparison/Equal/Equal Functor/Equal Functor.lvclass"/>
+				<Item Name="Equal Comparable.lvclass" Type="LVClass" URL="/&lt;vilib&gt;/Comparison/Equal/Equal Comparable/Equal Comparable.lvclass"/>
+				<Item Name="Search Unsorted 1D Array.vim" Type="VI" URL="/&lt;vilib&gt;/Array/Search Unsorted 1D Array.vim"/>
+				<Item Name="Search Unsorted 1D Array Core.vim" Type="VI" URL="/&lt;vilib&gt;/Array/Helpers/Search Unsorted 1D Array Core.vim"/>
+				<Item Name="Equals.vim" Type="VI" URL="/&lt;vilib&gt;/Comparison/Equals.vim"/>
 			</Item>
 			<Item Name="ni_opcua.dll" Type="Document" URL="ni_opcua.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
