@@ -9,6 +9,7 @@
 	<Property Name="varPersistentID:{0E4163BE-475C-4232-9765-DACBEFE2F1F9}" Type="Ref">/My Computer/Shared_variables.lvlib/PLC/Temperatura</Property>
 	<Property Name="varPersistentID:{0EEDB8EB-6155-4924-8254-F8EBD654594D}" Type="Ref">/My Computer/Shared_variables.lvlib/Gases/H2S</Property>
 	<Property Name="varPersistentID:{1440EBFB-D064-46B8-A5F3-34890F0D186D}" Type="Ref">/My Computer/Shared_variables.lvlib/SAI/Corriente S</Property>
+	<Property Name="varPersistentID:{19C21F25-FD63-4398-9E40-33C21971D7C5}" Type="Ref">/My Computer/Shared_variables.lvlib/DB/_DB_prev_time</Property>
 	<Property Name="varPersistentID:{266B8903-06A2-41C7-A62A-B94505FB2211}" Type="Ref">/My Computer/Shared_variables.lvlib/PLC/conc_H2_1</Property>
 	<Property Name="varPersistentID:{2C13BCA2-3DD2-4FB7-A45F-16B108FD7052}" Type="Ref">/My Computer/Shared_variables.lvlib/PLC/EV4</Property>
 	<Property Name="varPersistentID:{34CEC7E5-6751-402E-B461-79391D3B6122}" Type="Ref">/My Computer/Shared_variables.lvlib/PLC/consumoCompresor</Property>
